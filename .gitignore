@@ -1,0 +1,5 @@
+.env
+node_modules/
+pdfs/
+.DS_Store
+.claude/

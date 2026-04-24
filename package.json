@@ -1,0 +1,21 @@
+{
+  "name": "just-go-agent",
+  "version": "1.0.0",
+  "description": "Agente IA que gera roteiros de viagem personalizados via WhatsApp",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@fastify/formbody": "^7.4.0",
+    "@fastify/static": "^7.0.0",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.28.0",
+    "ioredis": "^5.3.2",
+    "puppeteer": "^22.0.0",
+    "twilio": "^5.0.0"
+  }
+}
